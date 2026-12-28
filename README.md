@@ -1,6 +1,7 @@
 <div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=44&pause=1000&color=2ECC71&center=true&vCenter=true&width=1100&height=130&lines=MECCHA+CHAMELEON+HACK+2026;ESP+%7C+AIMBOT+%7C+GOD+MODE;BLEND+IN+OR+STAND+OUT" alt="Meccha Chameleon Hack 2026" />
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/c3b8b15b-f0cc-4488-94c2-ac394cf857a6" />
 
 <br/>
 
